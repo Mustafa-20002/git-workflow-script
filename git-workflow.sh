@@ -12,12 +12,11 @@ echo
 
 if [ "$commit_message"]  -lt  2; then
 
-echo " "Please add meaningful message""
+echo  "Please add meaningful message"
 
 else 
 
 git commit -m "commit_message"
-git remote add origin https://github.com/Mustafa-20002/git-workflow-script.git
 git push -u origin main
 
 
