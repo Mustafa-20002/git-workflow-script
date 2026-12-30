@@ -5,8 +5,6 @@ git add  .
 
 read -r -p  "Enter commit message: "  message 
 
-echo 
-
 if [[ "$message" -lt  2 ]];then
 
 echo  "Please add meaningful message"
